@@ -1,0 +1,8 @@
+Run the following to fetch dataset and generate trainingData.ts:
+
+1. pip install datasets
+2. python3 scripts/convert_dataset.py --limit 2000
+
+After that, start your project (example):
+npm install
+npm run dev
